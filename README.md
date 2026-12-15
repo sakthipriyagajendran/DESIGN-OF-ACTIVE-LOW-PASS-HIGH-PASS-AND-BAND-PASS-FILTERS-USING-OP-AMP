@@ -44,7 +44,8 @@ A LPF allows frequencies from 0 to higher cut of frequency, fH. At fH the gain i
 <img width="1005" height="488" alt="image" src="https://github.com/user-attachments/assets/04b8a789-725b-498c-909a-24f3d535bdb1" />
 
 # PRACTICAL GRPAH:
-PASTE UR GRAPH HERE
+<img width="1375" height="1119" alt="image" src="https://github.com/user-attachments/assets/1ccd83a0-056c-4df7-9830-5cb35a62c127" />
+
 # THEORY 
 # HIGH PASS FILTER
 The frequency at which the magnitude of the gain is 0.707 times the maximum value of gain is called low cut off frequency. Obviously, all frequencies higher than fL are pass band frequencies with the highest frequency determined by the closed –loop band width all of the op- amp.
@@ -72,7 +73,8 @@ The frequency at which the magnitude of the gain is 0.707 times the maximum valu
 
 
 # PRACTICAL GRPAH:
-PASTE UR GRAPH HERE
+<img width="1381" height="1078" alt="image" src="https://github.com/user-attachments/assets/27c7f127-4852-48ce-a657-2d8bbb3d055a" />
+
 # THEORY 
 # BAND PASS FILTER
 A band pass filter has a pass band between two cutoff frequencies fH and fL such that fH > fL. Any input frequency outside this pass band is attenuated. There are two types of band-pass filters. Wide band pass and Narrow band pass filters. We can define a filter as wide band pass if its quality factor Q <10. If Q>10, then we call the filter a narrow band pass filter. A wide band pass filter can be formed by simply cascading high-pass and low-pass sections. The order of band pass filter depends on the order of high pass and low pass sections.
@@ -100,7 +102,8 @@ A band pass filter has a pass band between two cutoff frequencies fH and fL such
 <img width="1055" height="537" alt="image" src="https://github.com/user-attachments/assets/1b24ba4f-6fd5-4e79-96c7-5a913eff0217" />
 
 # PRACTICAL GRPAH:
-PASTE UR GRAPH HERE
+<img width="1457" height="1124" alt="image" src="https://github.com/user-attachments/assets/63f788fb-b300-414a-ade5-0e2a52ed36c1" />
+
 
 # PROCEDURE - (LPF & HPF):
 1.	Connect the circuit as shown in the circuit diagram.
